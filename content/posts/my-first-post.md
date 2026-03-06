@@ -1,12 +1,7 @@
 +++
-date = '2026-02-04T12:18:18+05:30'
-draft = true
+date = '2026-02-04T12:12:49+05:30'
+draft = false
 title = 'My First Post'
 +++
-
-# MYBLOG
-## Introduction
-
-This is **bold** TEXT and this is *emphasized* text.
-
-Visit the [Hugo](https://gohugo.io) website!
+THis is my first post 
+hello welcome to my site
